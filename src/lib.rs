@@ -1,3 +1,4 @@
+#![forbid(unsafe_code)]
 //! SigmaOS-kdump — kdump/kexec crash kernel inspection.
 //!
 //! Reads kexec sysfs state, parses crashkernel= from the kernel

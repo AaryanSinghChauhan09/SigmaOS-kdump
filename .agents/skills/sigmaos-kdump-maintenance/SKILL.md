@@ -1,6 +1,6 @@
 ---
 name: sigmaos-kdump-maintenance
-description: Maintain SigmaOS-kdump (system): kdump component
+description: "Maintain SigmaOS-kdump (system): kdump component"
 ---
 
 # SigmaOS-kdump Maintenance & Parity Skill

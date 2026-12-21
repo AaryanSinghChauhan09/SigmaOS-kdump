@@ -3,7 +3,7 @@ name = "SigmaOS-kdump"
 tier = 2
 stability = "beta"
 language = "rust"
-description = "kdump component"
+description = "kdump/kexec crash kernel inspection"
 upstream = []
 
 [contract]

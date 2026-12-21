@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** kdump component
+- **Description:** kdump/kexec crash kernel inspection
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-kdump` · Version `0.1.0` · Kind `kernel_subsystem` · Category `Kernel`
 - **Declared Maturity:** `Implemented` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No

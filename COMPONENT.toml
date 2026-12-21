@@ -7,7 +7,7 @@ description = "kdump/kexec crash kernel inspection"
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["sigmaos-kdump"]
 depends_on = []
 
 [maturity]

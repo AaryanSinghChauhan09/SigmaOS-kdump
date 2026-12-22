@@ -4,7 +4,7 @@ kdump component
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-kdump`
 - **Maturity:** Implemented
 - **Language:** rust
 

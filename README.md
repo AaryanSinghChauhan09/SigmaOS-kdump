@@ -1,6 +1,6 @@
 # SigmaOS-kdump
 
-- **Description:** kdump component
+- **Description:** kdump/kexec crash kernel inspection
 - **Language:** rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 2 source file(s), ~263 non-empty LOC
 - **Tests:** `tests/` present

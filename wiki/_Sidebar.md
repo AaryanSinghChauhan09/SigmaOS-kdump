@@ -1,6 +1,7 @@
 ## SigmaOS-kdump
 
 - [Home](Home.md)
+- [Development-Plan](Development-Plan.md) — SigmaOS-kdump — Development Plan
 - [kdump_Wiki](kdump_Wiki.md) — SigmaOS-kdump Component Wiki
 
 ## Fleet
